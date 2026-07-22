@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#c43b55" />
+  <title>Ariana — My Love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito:wght@400;600;700;800&family=Sacramento&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="heart-rain" id="heartRain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand-mini" href="#top">A + S</a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="mainNav">
+      <a href="#story">Story</a>
+      <a href="#photos">Photos</a>
+      <a href="#flight">Flight</a>
+      <a href="#halal">Halal</a>
+      <a href="#letter">Letter</a>
+      <a href="#dreams">Dreams</a>
+    </nav>
+  </header>
+
+  <aside class="music-player" id="musicPlayer">
+    <button type="button" class="music-btn" id="musicBtn" aria-label="Play love song">
+      <span class="music-icon" id="musicIcon">▶</span>
+    </button>
+    <div class="music-info">
+      <p class="music-title">Our Love Song</p>
+      <p class="music-sub" id="musicSub">Tap play</p>
+      <div class="music-bar"><span id="musicProgress"></span></div>
+    </div>
+    <audio id="loveAudio" src="music.mp3" preload="metadata" loop></audio>
+  </aside>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="ariana-hero.jpeg" alt="" />
+        <div class="hero-wash"></div>
+      </div>
+      <div class="hero-copy">
+        <p class="brand">Ariana</p>
+        <h1>Soon my wife. Already my love.</h1>
+        <p class="lead">From Switzerland to Morocco — a sweet, funny, 100% halal love story.</p>
+        <div class="cta-row">
+          <a class="btn" href="#flight">Watch her flight</a>
+          <a class="btn btn-ghost" href="#letter">Read my letter</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>I love you</span><span>·</span>
+        <span>Switzerland → Morocco</span><span>·</span>
+        <span>soon my wife</span><span>·</span>
+        <span>inchaAllah</span><span>·</span>
+        <span>halal forever</span><span>·</span>
+        <span>Ariana my heart</span><span>·</span>
+        <span>I love you</span><span>·</span>
+        <span>Switzerland → Morocco</span><span>·</span>
+        <span>soon my wife</span><span>·</span>
+        <span>inchaAllah</span><span>·</span>
+        <span>halal forever</span><span>·</span>
+        <span>Ariana my heart</span><span>·</span>
+      </div>
+    </section>
+
+    <section class="story" id="story">
+      <p class="eyebrow">Our story</p>
+      <h2>Two hearts. Two countries. One destination.</h2>
+      <p class="section-text">
+        She is in Switzerland. I am in Morocco. We miss each other, we laugh, we make serious promises.
+        Soon she will fly to meet me for real — to build a beautiful, pure, and halal life together. InchaAllah.
+      </p>
+
+      <div class="story-grid">
+        <article>
+          <span class="num">01</span>
+          <h3>Switzerland</h3>
+          <p>My future wife — soft like chocolate, strong like the Alps.</p>
+        </article>
+        <article>
+          <span class="num">02</span>
+          <h3>The red thread</h3>
+          <p>Late calls, hand-hearts on video, silly jokes, and “I love you” every night.</p>
+        </article>
+        <article>
+          <span class="num">03</span>
+          <h3>Morocco</h3>
+          <p>Soon here. Mint tea, sunshine, family… and a clean, halal proposal.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="timeline" id="timeline">
+      <p class="eyebrow">Little chapters</p>
+      <h2>How our love grew</h2>
+      <p class="section-text">Not perfect. Not Hollywood. Just real — and that is better.</p>
+      <ol class="timeline-list">
+        <li>
+          <strong>First spark</strong>
+          <span>Two strangers. One conversation. Suddenly my day had a favorite notification.</span>
+        </li>
+        <li>
+          <strong>Long-distance soft chaos</strong>
+          <span>Time zones, good mornings, good nights, and missing someone you have never hugged yet.</span>
+        </li>
+        <li>
+          <strong>Serious talks</strong>
+          <span>Marriage. Respect. Halal. Family. Future. The kind of love that plans.</span>
+        </li>
+        <li>
+          <strong>Morocco soon</strong>
+          <span>She wants to come. I am ready. Airport butterflies loading…</span>
+        </li>
+      </ol>
+    </section>
+
+    <section class="gallery" id="photos">
+      <p class="eyebrow">Her photos</p>
+      <h2>Ariana, in every frame of my heart</h2>
+      <p class="section-text">A private little museum. Tap a photo to open it big. Smiling is mandatory.</p>
+
+      <div class="photo-grid">
+        <button type="button" class="photo-card" data-full="ariana-4.jpeg" data-caption="The smile that quietly ruins me">
+          <img src="ariana-4.jpeg" alt="Ariana smiling softly" loading="lazy" />
+          <span>The smile that quietly ruins me</span>
+        </button>
+        <button type="button" class="photo-card" data-full="ariana-3.jpeg" data-caption="Too pretty mode activated">
+          <img src="ariana-3.jpeg" alt="Ariana with pink hair highlights" loading="lazy" />
+          <span>Too pretty mode activated</span>
+        </button>
+        <button type="button" class="photo-card featured" data-full="ariana-together.jpeg" data-caption="One heart from two countries">
+          <img src="ariana-together.jpeg" alt="Us making a heart together on a video call" loading="lazy" />
+          <span>One heart from two countries</span>
+        </button>
+        <button type="button" class="photo-card" data-full="ariana-hero.jpeg" data-caption="Playful Ariana — my weakness">
+          <img src="ariana-hero.jpeg" alt="Playful Ariana with a peace sign" loading="lazy" />
+          <span>Playful Ariana — my weakness</span>
+        </button>
+        <button type="button" class="photo-card" data-full="ariana-2.jpeg" data-caption="Sunshine + Ariana = public danger">
+          <img src="ariana-2.jpeg" alt="Ariana outside in the sun" loading="lazy" />
+          <span>Sunshine + Ariana = public danger</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="flight" id="flight">
+      <p class="eyebrow">Coming soon</p>
+      <h2>Special flight: Switzerland → Morocco</h2>
+      <p class="section-text">
+        Destination: my heart. Luggage: love, courage, and a future wife.
+        Tap the button to make the plane take off.
+      </p>
+
+      <div class="map-stage">
+        <svg class="route-map" viewBox="0 0 900 420" role="img" aria-label="Flight path from Switzerland to Morocco">
+          <defs>
+            <linearGradient id="skyGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#ffe6ef" />
+              <stop offset="55%" stop-color="#ffd7b8" />
+              <stop offset="100%" stop-color="#c8e7d2" />
+            </linearGradient>
+          </defs>
+
+          <rect width="900" height="420" rx="28" fill="url(#skyGrad)" />
+          <path d="M0 320 C140 260 220 300 340 280 C470 255 520 310 650 290 C760 275 820 300 900 270 L900 420 L0 420 Z" fill="#f4c9a8" opacity="0.55" />
+          <path d="M0 360 C180 320 300 350 430 330 C580 305 670 350 900 320 L900 420 L0 420 Z" fill="#e8b48f" opacity="0.45" />
+
+          <g class="city swiss">
+            <circle cx="210" cy="120" r="10" fill="#d62839" />
+            <text x="210" y="98" text-anchor="middle">Switzerland</text>
+            <text x="210" y="150" text-anchor="middle" class="sub">Ariana starts here</text>
+          </g>
+          <g class="city morocco">
+            <circle cx="690" cy="300" r="10" fill="#1f7a4c" />
+            <text x="690" y="278" text-anchor="middle">Morocco</text>
+            <text x="690" y="330" text-anchor="middle" class="sub">Saif is waiting</text>
+          </g>
+
+          <path id="flightPath" class="dashed-route" d="M210 120 C320 40, 480 70, 560 160 C620 220, 650 260, 690 300" fill="none" stroke="#5b3a2e" stroke-width="3" stroke-dasharray="10 10" />
+          <g id="plane" class="plane"></g>
+        </svg>
+
+        <div class="flight-controls">
+          <button type="button" class="btn" id="flyBtn">Fly Ariana to Morocco</button>
+          <p class="flight-status" id="flightStatus">Plane on the ground in Geneva… ready for Morocco.</p>
+        </div>
+
+        <div class="boarding-pass" id="boardingPass">
+          <div>
+            <p class="pass-label">Passenger</p>
+            <p class="pass-value">Ariana</p>
+          </div>
+          <div>
+            <p class="pass-label">From</p>
+            <p class="pass-value">Switzerland</p>
+          </div>
+          <div>
+            <p class="pass-label">To</p>
+            <p class="pass-value">Morocco</p>
+          </div>
+          <div>
+            <p class="pass-label">Reason</p>
+            <p class="pass-value">Love + Nikah</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="halal" id="halal">
+      <p class="eyebrow">Our intention</p>
+      <h2>We do it right. We do it halal.</h2>
+      <p class="section-text">
+        Not just “we like each other.” We want a clean, blessed, serious relationship.
+        She wants to be my wife. I want to be her husband. Soon. InchaAllah.
+      </p>
+
+      <ul class="promise-list">
+        <li>
+          <strong>Respect</strong>
+          <span>We protect each other. We stay dignified. We choose honor.</span>
+        </li>
+        <li>
+          <strong>Clear intention</strong>
+          <span>No games. A real proposal. A real family.</span>
+        </li>
+        <li>
+          <strong>Nikah inchaAllah</strong>
+          <span>The most beautiful “yes” — before Allah, in peace.</span>
+        </li>
+        <li>
+          <strong>Still laughing</strong>
+          <span>Because serious love can still be very funny.</span>
+        </li>
+      </ul>
+
+      <div class="funny-box">
+        <p class="script">Official couple rule:</p>
+        <p>“I love you” at least 7 times a day. Fine if you forget: one giant hug the second she lands in Morocco.</p>
+      </div>
+    </section>
+
+    <section class="quotes" id="quotes">
+      <p class="eyebrow">Soft words</p>
+      <h2>Things I want her to hear</h2>
+      <div class="quote-slider">
+        <p class="quote-text" id="quoteText">“Distance is temporary. You are forever, inchaAllah.”</p>
+        <div class="quote-dots" id="quoteDots" aria-hidden="true"></div>
+        <button type="button" class="btn btn-soft" id="nextQuote">Next sweet line</button>
+      </div>
+    </section>
+
+    <section class="counter-section">
+      <h2>Love counter</h2>
+      <p class="section-text">Every tap = +1 digital “I love you” sent to Ariana.</p>
+      <div class="love-meter">
+        <p class="big-count" id="loveCount">0</p>
+        <p class="count-label">I love yous saved so far</p>
+        <button type="button" class="btn" id="loveBtn">Send I love you</button>
+      </div>
+    </section>
+
+    <section class="letter" id="letter">
+      <p class="eyebrow">For her</p>
+      <h2>A love letter</h2>
+      <article class="letter-body">
+        <p class="script">My dear Ariana,</p>
+        <p>
+          If you are reading this, I put my whole heart on one page.
+          Not to look pretty — to make sure you see clearly what I feel:
+          you are not “a girl I like.” You are <em>the</em> woman I want to build with.
+        </p>
+        <p>
+          You are in Switzerland, I am in Morocco, and sometimes the distance hurts.
+          But it also taught us something beautiful:
+          we love each other for real — with truth, patience, and intention.
+        </p>
+        <p>
+          Soon you will come to see me. I already imagine your smile at the airport,
+          my heart beating too fast, and that moment when we both say:
+          “Okay… this is real.”
+        </p>
+        <p>
+          I want to marry you. Properly. Halal. With respect, with intention,
+          with Allah at the center. InchaAllah you will be my wife,
+          and I will be your husband — for the best days, the laughs, and life.
+        </p>
+        <p>
+          Thank you for existing. Thank you for being soft, strong, funny, and sincere.
+          I love you. Again. Again. And again.
+        </p>
+        <p class="signoff script">Your future husband,<br />with all my love</p>
+      </article>
+    </section>
+
+    <section class="dreams" id="dreams">
+      <p class="eyebrow">When she arrives</p>
+      <h2>Our first Morocco dreams</h2>
+      <p class="section-text">A tiny wishlist for when Switzerland lands in Morocco.</p>
+      <div class="dream-grid">
+        <article>
+          <h3>Airport moment</h3>
+          <p>That first look. That first shy smile. That “we finally made it.”</p>
+        </article>
+        <article>
+          <h3>Mint tea date</h3>
+          <p>Sweet tea, warm air, and talking like we have all the time in the world.</p>
+        </article>
+        <article>
+          <h3>Meet the family</h3>
+          <p>Respect, nerves, laughter — and showing them the woman of my heart.</p>
+        </article>
+        <article>
+          <h3>Halal future talk</h3>
+          <p>Nikah plans, dreams, names of cities, and a life built the right way.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="reasons">
+      <p class="eyebrow">Why Ariana</p>
+      <h2>A completely biased (and true) list</h2>
+      <ol class="reason-list" id="reasonList">
+        <li>Because her smile disconnects the Wi‑Fi in my brain</li>
+        <li>Because she wants an honest, halal love story</li>
+        <li>Because she is Swiss… but my heart already gave her a Moroccan passport</li>
+        <li>Because we already make a perfect heart on video calls</li>
+        <li>Because “soon my wife” makes me crazy (the good crazy)</li>
+        <li>Because even 2000 km away, she already feels like home</li>
+        <li>Because she is soft with my heart and serious with our future</li>
+        <li>Because loving her feels like the easiest truth I know</li>
+      </ol>
+    </section>
+
+    <section class="fun-quiz" id="fun">
+      <p class="eyebrow">Just for fun</p>
+      <h2>True or false?</h2>
+      <p class="section-text">Tap the answers. Spoiler: everything about us is true.</p>
+      <div class="quiz-list" id="quizList">
+        <button type="button" class="quiz-item" data-answer="true">Ariana is coming to Morocco soon.</button>
+        <button type="button" class="quiz-item" data-answer="true">We want to make it halal.</button>
+        <button type="button" class="quiz-item" data-answer="true">She wants to be my wife.</button>
+        <button type="button" class="quiz-item" data-answer="true">I already love her more than my phone battery loves chargers.</button>
+      </div>
+      <p class="quiz-result" id="quizResult"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="script">Ariana × Morocco × Love × Halal</p>
+    <p>Made with too much love. InchaAllah face to face soon.</p>
+    <button type="button" class="btn" id="surpriseBtn">Surprise hearts</button>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close photo">×</button>
+    <img id="lightboxImg" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
